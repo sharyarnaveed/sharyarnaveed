@@ -1,7 +1,7 @@
 const SITE_URL = "https://sharyarnaveed.vercel.app";
-const DEFAULT_TITLE = "Sharyar Naveed, Web and Creative Developer";
+const DEFAULT_TITLE = "Sharyar Naveed, AI & Software Engineer";
 const DEFAULT_DESCRIPTION =
-  "Sharyar Naveed is a web and creative developer based in Pakistan. Building full stack web and mobile products with clean code, thoughtful design, and AI powered features.";
+  "Sharyar Naveed is an AI and software engineer in Islamabad, Pakistan, building production web apps, LLM agents with tool calling, fine tuned models and semantic search.";
 
 function upsertMeta(attr, key, content) {
   if (!content) return;
