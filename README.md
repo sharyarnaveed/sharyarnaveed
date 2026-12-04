@@ -1,193 +1,56 @@
-<!--
-  ████████████████████████████████████████████████████████████████████████
-  ██                                                                    ██
-  ██   SHARYAR NAVEED · GITHUB PROFILE README                          ██
-  ██   Color Palette: #26214a · #3A345B · #71557A · #D183A9 · #F3C8DD ██
-  ██                                                                    ██
-  ████████████████████████████████████████████████████████████████████████
--->
+<!-- palette: dark navy #03062F · icy blue #D7F2EF -->
 
-<div align="center">
-
-<img src="./assets/banner-header.svg" width="100%"/>
-
-</div>
-
-<div align="center">
-
-<a href="https://github.com/sharyarnaveed">
-  <img src="https://readme-typing-svg.demolab.com?font=Doto&size=18&pause=1400&color=D183A9&center=true&vCenter=true&width=760&height=34&weight=900&lines=Hi%2C+I'm+Sharyar+%E2%80%94+Web+%26+Creative+Developer;Building+full-stack+products+from+concept+to+deployment;Timetablr+%E2%80%94+2%2C500%2B+active+university+users+%26+growing;Currently+open+to+freelance+%26+startup+projects" alt="Typing SVG" />
+<a href="https://sharyarnaveed.vercel.app/">
+  <img src="./assets/header.svg" width="100%" alt="hey, i'm sharyar. ai & software engineer" />
 </a>
 
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=sharyarnaveed&style=for-the-badge&color=71557A&label=PROFILE+VIEWS)&nbsp;
-![Followers](https://img.shields.io/github/followers/sharyarnaveed?style=for-the-badge&label=FOLLOWERS&color=3A345B&logoColor=F3C8DD)
-
-</div>
-
 <br/>
 
-<img src="./assets/section-about.svg" width="100%"/>
+<a href="https://sharyarnaveed.vercel.app/"><img src="https://img.shields.io/badge/portfolio-03062F?style=flat-square&logo=vercel&logoColor=D7F2EF" /></a>
+<a href="https://sharyarnaveed.vercel.app/Sharyar_Naveed.pdf"><img src="https://img.shields.io/badge/resume-D7F2EF?style=flat-square&logo=readdotcv&logoColor=03062F" /></a>
+<a href="https://www.linkedin.com/in/sharyar-naveed-a3b14a27b/"><img src="https://img.shields.io/badge/linkedin-03062F?style=flat-square&logo=linkedin&logoColor=D7F2EF" /></a>
+<a href="https://www.instagram.com/sharyar_naveed/"><img src="https://img.shields.io/badge/instagram-03062F?style=flat-square&logo=instagram&logoColor=D7F2EF" /></a>
+<a href="mailto:sharyarmalik430@gmail.com"><img src="https://img.shields.io/badge/email-03062F?style=flat-square&logo=gmail&logoColor=D7F2EF" /></a>
 
-<br/>
+AI and software engineer in Islamabad, Pakistan. I build production web apps and AI
+products, from LLM agents with tool calling to fine tuned models and semantic search,
+mostly in TypeScript, Python and PostgreSQL.
 
-<table>
-<tr>
-<td width="55%" valign="top">
+### `experience`
 
-```
-▸ Building and shipping Timetablr end-to-end
-  — backend, mobile app, and web landing page
+| | | |
+|:--|:--|--:|
+| **Infrix** | ai & full stack developer · remote, fremont ca | `apr – oct 2026` |
+| **Inostrik** | full stack developer · remote, part time | `nov 2024 – jan 2026` |
+| **Prosensia** | php developer · remote | `nov 2023 – jul 2024` |
+| **Orca Clan Tech** | junior web developer · abbottabad | `jul – oct 2023` |
 
-▸ Strong full-stack base across Next.js, Nuxt.js,
-  Vue, React Native, Node.js, PHP, and Supabase
+### `selected work`
 
-▸ Comfortable with payments (Stripe),
-  backend-as-a-service (Appwrite, Supabase),
-  and REST API design
+**[TimeTablr ↗](https://www.timetablr.tech/)** · mobile app · 2025<br/>
+Student timetable app on Google Play with 2,500+ users. AI agent features, Elasticsearch, Redis caching and cron reminders on a self managed Docker cluster.<br/>
+<sub>`react native` · `next.js` · `supabase` · `elasticsearch` · `redis` · `docker`</sub>
 
-▸ Picked up Python for data and automation work
+**[Prepzy ↗](https://prepzy.tech/)** · final year project<br/>
+AI exam prep for FSc and pre medical students on a Qwen 2.5 3B model I fine tuned on a curated curriculum dataset.<br/>
+<sub>`python` · `qwen 2.5` · `hugging face` · `fine tuning` · `faiss`</sub>
 
-▸ Always iterating — I'd rather ship something real
-  than perfect something theoretical
-```
+**[Peacock Wholesale OMS ↗](https://peacockwholesale.io/products)** · full stack · 2025<br/>
+Multi tenant order management for a global K Beauty wholesaler, with payouts through Airwallex and Wise and Intercom ticket sync.<br/>
+<sub>`next.js` · `typescript` · `supabase` · `airwallex` · `wise`</sub>
 
-</td>
-<td width="45%" valign="top" align="center">
+**[Backloom ↗](https://www.npmjs.com/package/backloom)** · cli tool · 2026<br/>
+Open source npm CLI that scaffolds structured Express backends. `npx backloom init`<br/>
+<sub>`node.js` · `typescript` · `express` · `npm`</sub>
 
-<img src="./assets/illustration-desk.svg" width="100%"/>
+→ [more on the portfolio](https://sharyarnaveed.vercel.app/)
 
-</td>
-</tr>
-</table>
+### `tools`
 
-<br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,express,nextjs,react,vue,nuxtjs,postgres,supabase,redis,mongodb,docker,nginx,linux,git&theme=dark&perline=17" />
 
-<div align="center">
+### `activity`
 
-**Connect with me**
+<img src="https://streak-stats.demolab.com?user=sharyarnaveed&hide_border=true&background=03062F&ring=D7F2EF&fire=D7F2EF&currStreakNum=D7F2EF&currStreakLabel=D7F2EF&sideNums=D7F2EF&sideLabels=8C9FB0&dates=8C9FB0&stroke=1F2450" width="100%" />
 
-<a href="mailto:sharyarmalik430@gmail.com"><img src="https://img.shields.io/badge/Gmail-4B1535?style=for-the-badge&logo=gmail&logoColor=F3C8DD"/></a>&nbsp;
-<a href="https://github.com/sharyarnaveed"><img src="https://img.shields.io/badge/GitHub-3A345B?style=for-the-badge&logo=github&logoColor=F3C8DD"/></a>
-
-</div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<img src="./assets/section-stats.svg" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-
-
-<img
-  src="https://streak-stats.demolab.com?user=sharyarnaveed&theme=transparent&hide_border=true&background=3A345B&ring=D183A9&fire=F3C8DD&currStreakLabel=F3C8DD&sideLabels=D183A9&dates=F3C8DD&sideNums=F3C8DD&currStreakNum=F3C8DD&stroke=71557A&font=Doto"
-  width="70%"
-/>
-
-</div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<img src="./assets/section-tools.svg" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=nextjs,nuxtjs,vue,react,tailwind,nodejs,express,php,python,supabase,git,github,vscode&theme=dark" />
-
-</div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<img src="./assets/section-repos.svg" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/repo-timetablr.svg" width="48%"/>&nbsp;<img src="./assets/repo-spellingbee.svg" width="48%"/>
-
-</div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<img src="./assets/section-tech.svg" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-<br/>
-
-<img src="https://img.shields.io/badge/Next.js-3A345B?style=for-the-badge&logo=nextdotjs&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Nuxt.js-4B1535?style=for-the-badge&logo=nuxtdotjs&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Vue.js-71557A?style=for-the-badge&logo=vuedotjs&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/React%20Native-D183A9?style=for-the-badge&logo=react&logoColor=3A345B"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Node.js-3A345B?style=for-the-badge&logo=nodedotjs&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Express-4B1535?style=for-the-badge&logo=express&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/PHP-71557A?style=for-the-badge&logo=php&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Python-D183A9?style=for-the-badge&logo=python&logoColor=3A345B"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Supabase-3A345B?style=for-the-badge&logo=supabase&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Appwrite-4B1535?style=for-the-badge&logo=appwrite&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Stripe-71557A?style=for-the-badge&logo=stripe&logoColor=F3C8DD"/>&nbsp;
-<img src="https://img.shields.io/badge/Tailwind-D183A9?style=for-the-badge&logo=tailwindcss&logoColor=3A345B"/>
-
-</div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<img src="./assets/section-connect.svg" width="100%"/>
-
-<br/>
-
-<div align="center">
-
-<a href="mailto:sharyarmalik430@gmail.com"><img src="https://img.shields.io/badge/sharyarmalik430%40gmail.com-4B1535?style=for-the-badge&logo=gmail&logoColor=F3C8DD"/></a>&nbsp;
-<a href="https://github.com/sharyarnaveed"><img src="https://img.shields.io/badge/sharyarnaveed-3A345B?style=for-the-badge&logo=github&logoColor=F3C8DD"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Doto&size=14&pause=2000&color=71557A&center=true&vCenter=true&width=600&height=28&weight=700&lines=Open+to+freelance+%7C+Open+to+collabs+%7C+Let's+build+something+real" alt="Status" />
-
-<br/><br/>
-
-<img src="./assets/banner-closing.svg" width="100%"/>
-
-</div>
+<sub>🏆 galactic problem solver · nasa space apps challenge 2025 &nbsp;·&nbsp; bs software engineering, pak-austria fachhochschule</sub>
